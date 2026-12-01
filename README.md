@@ -87,4 +87,4 @@ These features are passed to a temporal rule-based detector that identifies poss
 
 ## Disclaimer
 
-This project is intended for educational and experimental purposes. It is not a certified medical or emergency monitoring system.
+This project is intended for educational and experimental purposes. It is not a certified medical or emergency monitoring system for now.
